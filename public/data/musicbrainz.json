@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": null,
+  "sources": [
+    "MusicBrainz (existing release records; exact-date metadata only)",
+    "Wikimedia On This Day feed (music-related events, births and deaths)"
+  ],
+  "dates": {},
+  "history": {}
+}
